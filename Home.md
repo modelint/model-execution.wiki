@@ -16,11 +16,15 @@ The Elevator domain models are defined in a system package. The structure of thi
 Now let's say that we have only one domain built so far and put the focus on that. MX will be designed to execute multiple domains, but
 we're just keeping it simple for the discussion of concepts.
 
+### Execution Environment
+
 We need a name for the execution environment we are creating to run our elevator domain(s).
 
 In fact, we'll just call it that: Execution Environment (XE).
 
 So the XE represents a workspace where you load your model components (classes, states, activities) so that you can run them against various scenarios that you've defined.
+
+### Scenario
 
 That gets us to the next term: Scenario.
 
