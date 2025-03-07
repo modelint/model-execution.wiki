@@ -10,6 +10,7 @@ Why not implement? Well, there are a variety of model compilers that can deliver
 
 Let's see how all this works with the [Elevator Case Study](https://github.com/modelint/elevator).
 
-The Elevator system is defined in a system package whose structure is explained in the readme file here.
+The Elevator domain models are defined in a system package. The structure of this package is defined in the readme file of the
+[xuml-populate](https://github.com/modelint/xuml-populate) repository.
 
 
