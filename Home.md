@@ -28,5 +28,9 @@ So the XE represents a workspace where you load your model components (classes, 
 
 That gets us to the next term: Scenario.
 
-A Scenario 
+A Scenario defines an initial population of instances (Shafts, Doors, Cabins, Banks, etc) and a set of interactions among those instances and any external domains.
+
+Now we need a name or a specific sequence of interactions.
+
+
 
