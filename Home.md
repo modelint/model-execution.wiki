@@ -32,5 +32,7 @@ A Scenario defines an initial population of instances (Shafts, Doors, Cabins, Ba
 
 Now we need a name or a specific sequence of interactions.
 
+In fact, let's refer to the initial instance population of a model as a Context. We then define a set of scenarios that operate within the context we've established.
+
 
 
