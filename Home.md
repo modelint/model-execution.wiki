@@ -15,7 +15,7 @@ The Elevator domain models are defined in a system package. The structure of thi
 
 The xuml-populate tool parses the content of the system package and populates an [SM Metamodel](https://github.com/modelint/shlaer-mellor-metamodel) schema.
 
-It yields a <system>.ral file containing a text serialization of a TclRAL database. This database has a metamodel schema populated with one or more modeled domains.
+It yields a \<system\>.ral file containing a text serialization of a TclRAL database. This database has a metamodel schema populated with one or more modeled domains.
 
 If you only want to execute one domain, provide a single domain system to xuml-populate.
 
