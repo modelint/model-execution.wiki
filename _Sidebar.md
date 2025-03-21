@@ -10,13 +10,13 @@
 #### [Execution Class Diagram]()
 
 #### Classes
-+ [[Active System]]
 + [[Context]]
++ [[Domain]]
 + [[Execution Environment]]
 + [[Interaction]]
-+ [[Scenario]]
-+ [[Populated Domain]]
 + [[Populated Metamodel]]
++ [[Scenario]]
++ [[System]]
 + [[Type Mapping]]
 
 #### Relationships
