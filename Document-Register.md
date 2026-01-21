@@ -6,7 +6,7 @@ For tracking and reference purposes, every document has a unique document identi
 
 To make the table easy to read in this wiki we show only the document number (#) and not the full document id. 
 
-The prefix for all documents in the Dataflow Semantics Subsystem is:  `mint.dataflow.<doc_type>.<num>`
+The prefix for all documents in the Dataflow Semantics Subsystem is:  `mint.mx.<doc_type>.<num>`
 
 In Executable UML we split a domain into one or more subsystems. The Data Flow Semantics domain is fairly small so it is represented by a single subsystem with the same name.
 
