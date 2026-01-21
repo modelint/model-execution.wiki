@@ -10,8 +10,7 @@ The prefix for all documents in the Dataflow Semantics Subsystem is:  `mint.mx.<
 
 In Executable UML we split a domain into one or more subsystems. The Data Flow Semantics domain is fairly small so it is represented by a single subsystem with the same name.
 
-So, in the title block of a Technical Document document type, the full document id would be: `mint.elevator3.td.2` for the Elevator Subsystem Class Model.
-
+So, in the title block of a Technical Note document type, the full document id might be: `mint.mx.td.2`
 ## Technical Notes
 
 Informal notes, anything from a photo of a napkin or whiteboard sketch to a neatly formatted pdf is included here. These notes describe key concepts, challenges, issues and anything else contributing to the construction of the more formal Technical Documents.
