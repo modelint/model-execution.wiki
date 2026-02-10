@@ -7,7 +7,3 @@ We may want to be notified about a particular occurnce within some Stage such as
 ### Attributes
 
 No non-referential attributes.
-
-#### Name
-
-**Type:** X, based on String
