@@ -1,4 +1,4 @@
-An event is an occurence of interest that plays out during a Scenario. 
+An _event_ is an occurence of interest that plays out during a Scenario. 
 
 
 ### Identifiers
