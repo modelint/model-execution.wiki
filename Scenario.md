@@ -1,4 +1,4 @@
-We can observe and evaluate our World behaving in the context of one or more planned injected or observed events by defining a Scenario.
+We can observe and evaluate our World behaving in the context of one or more planned events by defining a Scenario.
 
 ### Identifiers
 1. Name
