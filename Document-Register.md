@@ -30,9 +30,7 @@ For class models, the **Other** column shows the relationship numbering range.
 
 | #   | Title | Author | Creation | Modification | Version | Native | Other |
 | :-: | :---- | :----- | :------- | :----------- | :------ | :--    | :--   |
-| 1   | [tn name) | Leon Starr | 2026-1-21 | 2026-1-21 | 0.0.1 | Flatland | 1-9
-
-(No tech document in register yet)
+| 1   | Scenario domain class model | Leon Starr | 2026-2-9 | 2026-2-9 | 0.0.1 | Flatland | 1-99
 
 
 
