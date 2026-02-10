@@ -1,1 +1,1 @@
-Copyright © 2025, Leon Starr at Model Integration, LLC under the MIT Open Source License
+Copyright © 2025-2026, Leon Starr at Model Integration, LLC under the MIT Open Source License
