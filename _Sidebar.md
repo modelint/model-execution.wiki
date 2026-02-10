@@ -6,7 +6,7 @@
 
 ---
 
-#### [Scenario Domain Class Diagram]
+#### [Scenario Domain Class Diagram]()
 
 + [[Direction]]
 + [[Event]]
