@@ -10,7 +10,3 @@ You can also think in terms of a system under test if you like, but World helps 
 ### Attributes
 
 No non-referential attributes.
-
-#### Name
-
-**Type:** X, based on String
