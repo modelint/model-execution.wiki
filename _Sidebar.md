@@ -23,7 +23,7 @@
 
 ### [[Execution Subsystem of Metamodel Domain]]
 
-#### [Execution Class Diagram]()
+#### [Class Diagram]()
 
 #### Classes
 + [[Context]]
