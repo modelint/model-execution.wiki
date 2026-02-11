@@ -6,17 +6,20 @@
 
 ---
 
-### [[Scenario Direction Domain]]
+### [[Model Debugger Domain]]
 
-#### [Scenario Direction Class Diagram]()
+#### [Class Diagram]()
 
-+ [[Direction]]
-+ [[Event]]
-+ [[Next Situation]]
-+ [[Note]]
++ [[Condition]]
++ [[Description]]
++ [[Execution Scope]]
++ [[Execution Unit]]
++ [[Field]]
++ [[Interaction]]
++ [[Pending Condition]]
 + [[Scenario]]
-+ [[Situation]]
-+ [[World]]
++ [[Stimulus]]
++ [[System]]
 
 ### [[Execution Subsystem of Metamodel Domain]]
 
