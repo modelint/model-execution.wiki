@@ -48,7 +48,7 @@
 + [[Type Mapping]]
 
 #### Relationships
-+ [[R1]]
++ [[R2000]]
 
 ---
 
