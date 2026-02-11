@@ -50,7 +50,3 @@
 #### Relationships
 + [[R2000]]
 
----
-
-
-### [[Resources]]
