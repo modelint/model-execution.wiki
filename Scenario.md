@@ -1,4 +1,4 @@
-We can observe and evaluate our World behaving in the context of one or more planned events by defining a Scenario.
+We can script a sequence of one or more planned stimuli and responses or conditions of interest to drive and observe the behavior of a [[System]].
 
 ### Identifiers
 1. Name
