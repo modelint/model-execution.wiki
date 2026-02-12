@@ -19,8 +19,14 @@ The Scenario will just issue the `Stop request` event on the right side directed
 
 #### Name
 
-**Type:** X, based on String
+A descriptive name such as `One bank one shaft L to 3` or maybe just `1B1S_L_to_3`
+
+**Type:** Scenario Name -> Name
 
 #### Description
 
-**Type:** X, based on String
+A general or detailed explanation of what the Scenario is doing such as:
+
+`Issue a stop request to a Cabin on the lobby level with its Door closed to go to the 3rd Floor`
+
+**Type:** Description -> String
