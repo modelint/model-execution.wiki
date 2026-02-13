@@ -8,7 +8,7 @@
 
 ### [[Model Debugger Domain]]
 
-#### [Class Diagram]()
+#### [Class Diagram](https://github.com/modelint/model-execution/blob/main/documentation/models/mdebug.pdf)
 
 #### Classes
 
