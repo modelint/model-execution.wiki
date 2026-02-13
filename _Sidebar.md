@@ -12,13 +12,15 @@
 
 #### Classes
 
-+ [[Condition]]
-+ [[Description]]
-+ [[Execution Scope]]
 + [[Execution Unit]]
-+ [[Field]]
 + [[Interaction]]
-+ [[Pending Condition]]
++ [[Interaction Property]]
++ [[Interaction Type]]
++ [[Monitor Scope]]
++ [[Pending Response]]
++ [[Property]]
++ [[Property Value]]
++ [[Response]]
 + [[Scenario]]
 + [[Stimulus]]
 + [[System]]
