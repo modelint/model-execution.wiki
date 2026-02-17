@@ -6,6 +6,12 @@ We interact with a System by injecting input and monitoring output.
 
 ### Attributes
 
+### Name
+
+The name of the interaction originates from some model element in the [[System]]. In Executable UML, this might be the name of an event specification in the case of a `signal` [[Action Type]] or the name of a `state` in a `state entry` Action Type.
+
+**Type:** Interaction Name -> Name
+
 #### Announce
 
 The interaction is announced to the user when it is injected (in the case of input) or occurs (output).
