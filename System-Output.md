@@ -6,6 +6,8 @@ Typically, we are only interested in selected outputs occurring in some expected
 
 Here we have an [[Action Type]] `external event` (as indicate by the >|| symbol) with a source [[Actor]] named `EVMAN:XFER<S1>` (an instance of XFER in the EVMAN domain) and an [[Actor Target]] `UI` (the UI domain). The System Output name is `Set destination` (the external event name) and there is one [[Supplied Parameter]] `Floor` with the value `3`.
 
+When (and if!) the System issues this external event, in the specified [[System Interaction]] sequence [[OR10]], appropriate debugger action will be taken (most likely just recording and or announcing the occurrence and moving on to the next System Interaction).
+
 
 
 ### Identifiers
