@@ -12,18 +12,20 @@
 
 #### Classes
 
++ [[Actor]]
++ [[Action Type]]
++ [[Actor Target]]
 + [[Execution Level]]
-+ [[Interaction]]
-+ [[Interaction Property]]
-+ [[Interaction Type]]
-+ [[Monitor Scope]]
-+ [[Pending Response]]
-+ [[Property]]
-+ [[Property Value]]
-+ [[Response]]
++ [[Modeling Language]]
++ [[Parameter]]
++ [[Pending System Output]]
++ [[Supplied Parameter]]
 + [[Scenario]]
-+ [[Stimulus]]
 + [[System]]
++ [[System Input]]
++ [[System Interaction]]
++ [[System Output]]
+
 
 #### Relationships
 
@@ -36,9 +38,11 @@
 + [[R7]]
 + [[R8]]
 + [[R9]]
-+ [[OR10]]
-
-
++ [[R11]]
++ [[R12]]
++ [[R13]]
++ [[R14]]
++ [[R15]]
 
 ### [[Execution Subsystem of Metamodel Domain]]
 
