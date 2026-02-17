@@ -2,7 +2,9 @@ Conditions or occurrences that we observe in the System are considered _system o
 
 Typically, we are only interested in selected outputs occurring in some expected sequence which is why we model these as [[System Interaction]]s. From the [Elevator Case Study](https://github.com/modelint/elevator), we might be interested in the following output:
 
+    EVMAN >|| UI : XFER<S1> Set destination( Floor=3 )
 
+Here we have an [[Action Type]] `external event` (as indicate by the >|| symbol) with a source [[Actor]] named `EVMAN:XFER<S1>` (an instance of XFER in the EVMAN domain) and an [[Actor Target]] `UI` (the UI domain). The System Output name is `Set destination` (the external event name) and there is one [[Supplied Parameter]] `Floor` with the value `3`.
 
 
 
