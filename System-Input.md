@@ -6,9 +6,7 @@ Here's an example:
 
     UI >|| EVMAN : Stop request -> ASLEV <S1-3>
 
-The [[Action Type]] `signal`
-
-
+Here we define a System Input from a simulated source [[Actor]] UI domain and inject a `signal` [[Action Type]] with the interaction name `Stop request` toward an [[Actor Target]] `ASLEV` (Accessible Shaft Level class) instance.
 
 ### Identifiers
 1. ID
