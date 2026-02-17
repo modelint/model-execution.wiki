@@ -14,7 +14,6 @@
 
 + [[Actor]]
 + [[Action Type]]
-+ [[Actor Target]]
 + [[Execution Level]]
 + [[Modeling Language]]
 + [[Parameter]]
@@ -25,6 +24,8 @@
 + [[System Input]]
 + [[System Interaction]]
 + [[System Output]]
++ [[Target Actor]]
+
 
 
 #### Relationships
