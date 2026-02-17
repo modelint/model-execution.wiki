@@ -1,4 +1,4 @@
-For debugging or testing purposes we can inject an input that would ordinarily originate from some internal component of the System.
+For debugging or testing purposes, we can inject an input that would ordinarily originate from some internal component of the System.
 
 Let's say we are debugging the [Elevator Case Study]() elevator management domain in isolation. A stop request signal directed at some instance of cabin would normally originate from the UI domain. But since that domain, or even a stub of that domain is not present in our [[System]] under test, we can inject it directly as a _system input_.
 
