@@ -1,6 +1,6 @@
 An optional or required value that modifies the behavior defined by some Action Type.
 
-For example, 
+An [[Action Type]] like `update attribute`, for example, might require the `attribute value` Qualifier.
 
 ### Identifiers
 1. Name + Action type
@@ -8,5 +8,7 @@ For example,
 ### Attributes
 
 #### Name
+
+The name is descriptive such as `attribute value`, `delay`, and so forth.
 
 **Type:** Qualifier Name -> based on Name
