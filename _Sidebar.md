@@ -52,8 +52,6 @@
 + [[R18]]
 + [[R19]]
 + [[R20]]
-+ [[R6 ‐ deprecated]]
-
 
 ### [[Execution Subsystem of Metamodel Domain]]
 
