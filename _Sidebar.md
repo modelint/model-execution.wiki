@@ -30,20 +30,6 @@
 + [[System Interaction]]
 + [[System Output]]
 
-
-
-
--- deprecated below
-
-
-
-+ [[System Input]]
-+ [[System Interaction]]
-+ [[System Output]]
-+ [[Target Actor]]
-
-
-
 #### Relationships
 
 + [[R1]]
