@@ -36,9 +36,7 @@
 -- deprecated below
 
 
-+ [[Supplied Parameter]]
-+ [[Scenario]]
-+ [[System]]
+
 + [[System Input]]
 + [[System Interaction]]
 + [[System Output]]
