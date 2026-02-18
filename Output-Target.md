@@ -1,4 +1,5 @@
 An Actor plays the role of a destination, recipient or target of a System Output interaction.
+
 --
 Here's an example where multiple such targets are specified in a System Interaction:
 
@@ -7,6 +8,7 @@ Here the source Actor is the EVMAN:Door<S1> instance which notifies both the UI 
 
 Not all actions have receivers. For example, if we had instead specified the System Output as:
 --
+
 Door<S1> [ OPENING ]
 We are simply specifying a condition. It occurs and is of interest to the debugger, but it is not directed to any particular destination.
 
