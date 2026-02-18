@@ -30,7 +30,7 @@
 + [[System Interaction]]
 + [[System Output]]
 
---
+-- deprecated below
 
 + [[Actor]]
 + [[Action Type]]
