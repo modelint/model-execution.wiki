@@ -35,9 +35,7 @@
 
 -- deprecated below
 
-+ [[Modeling Language]]
-+ [[Parameter]]
-+ [[Pending System Output]]
+
 + [[Supplied Parameter]]
 + [[Scenario]]
 + [[System]]
