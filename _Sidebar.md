@@ -12,6 +12,26 @@
 
 #### Classes
 
++ [[Role]]
++ [[Input Source]]
++ [[Input Target]]
++ [[Output Source]]
++ [[Output Target]]
++ [[Actor]]
++ [[Action Type]]
++ [[Execution Level]]
++ [[Modeling Language]]
++ [[Parameter]]
++ [[Pending System Output]]
++ [[Supplied Parameter]]
++ [[Scenario]]
++ [[System]]
++ [[System Input]]
++ [[System Interaction]]
++ [[System Output]]
+
+--
+
 + [[Actor]]
 + [[Action Type]]
 + [[Execution Level]]
