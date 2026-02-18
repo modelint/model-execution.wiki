@@ -2,7 +2,9 @@ In a code debugger we set breakpoints on lines of code. In a modeled system, we 
 
 
 ### Identifiers
-1. ID
+1. Name + Language
+
+Since the same Name might be used in more than one [[Modeling Language]], we include it in the identifier.
 
 ### Attributes
 
