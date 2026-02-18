@@ -35,7 +35,6 @@
 
 -- deprecated below
 
-+ [[Actor]]
 + [[Action Type]]
 + [[Execution Level]]
 + [[Modeling Language]]
