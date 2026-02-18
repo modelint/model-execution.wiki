@@ -12,24 +12,24 @@
 
 #### Classes
 
-+ [[Role]]
-+ [[Input Source]]
-+ [[Input Target]]
-+ [[Output Source]]
-+ [[Output Target]]
 + [[Actor]]
 + [[Action Type]]
 + [[Execution Level]]
++ [[Input Source]]
++ [[Input Target]]
 + [[Modeling Language]]
-+ [[Qualifier]]
-+ [[Qualification]]
-+ [[Pending System Output]]
-+ [[Scenario]]
++ [[Output Source]]
++ [[Output Target]]
 + [[Supplied Parameter]]
++ [[Qualifier]]
++ [[Role]]
++ [[Scenario]]
++ [[Qualification]]
 + [[System]]
 + [[System Input]]
 + [[System Interaction]]
 + [[System Output]]
+
 
 -- deprecated below
 
