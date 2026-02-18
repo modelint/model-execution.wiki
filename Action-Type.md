@@ -9,4 +9,4 @@ We name any kind of activity that can occur in or be injected into the user mode
 
 In the case of Shlaer-Mellor Executable UML, some examples might be `signal`, `state entry`, `attribute write`, etc.
 
-**Type:** Action Type Name, based on Name
+**Type:** Action Type Name -> Name
