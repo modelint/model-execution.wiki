@@ -8,4 +8,6 @@ A value provided for a Qualifier in a given System Interaction is a _qualificati
 
 #### Value
 
+A value supplied by the System Interaction. For example, the qualification `attribute name` might be assigned `Airspeed` for an Action Type `update attribute`.
+
 **Type:** Value Representation -> String
