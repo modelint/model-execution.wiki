@@ -4,7 +4,7 @@ Here's an example where multiple such targets are specified in the same System O
 
     EVMAN ~|| UI, SIO : Door<S1> [ OPENING ]
 
-Here the source Actor is the `EVMAN:Door<S1>` instance which notifies both the `UI` and `SIO`` domains, each a [Target Actor](https://github.com/modelint/model-execution/wiki/Target-Actor) that the OPENING state has been entered. In this case the Action Type is bridgeable condition state entry or implicit notification state entry or some such name.
+Here the source Actor is the `EVMAN:Door<S1>` instance which notifies both the `UI` and `SIO` domains, each an Actor, that the `OPENING` state has been entered. In this case, the Action Type is b`ridgeable condition state entry`.
 
 Not all actions have receivers. For example, if we had instead specified the System Output as:
 
