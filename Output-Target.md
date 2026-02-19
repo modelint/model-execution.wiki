@@ -8,9 +8,8 @@ Here the source Actor is the `EVMAN:Door<S1>` instance which notifies both the `
 
 Not all actions have receivers. For example, if we had instead specified the System Output as:
 
---
+    Door<S1> [ OPENING ]
 
-Door<S1> [ OPENING ]
 We are simply specifying a condition. It occurs and is of interest to the debugger, but it is not directed to any particular destination.
 
 ### Identifiers
