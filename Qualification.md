@@ -1,4 +1,4 @@
-A value provided for a Qualifier in a given System Interaction is a _qualification_.
+A value provided for a Qualifier in a given [[Interaction]] is a _qualification_.
 
 
 ### Identifiers
