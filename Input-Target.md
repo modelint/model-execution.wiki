@@ -2,7 +2,7 @@ An [[Actor]] plays the [[Role]] of an Input Target when it is the recipient, des
 
 Here, for example:
 
-    UI >|| EVMAN : Stop request -> ASLEV <S1-3>
+    UI >|| EVMAN : Stop request -> ASLEV<S1-3>
 
 The ASLEV (Accessible Shaft Level) instance is the target of the `Stop request` event.
 
