@@ -1,5 +1,9 @@
 An _actor_ is any behavioral component in a modeled system that we can interact with.
 
+For Executable UML these will be instances of classes, assigner state machines, and domains for the most part.
+
+Other Modeling Languages may define their own kinds of Actors.
+
 ### Identifiers
 1. ID
 
