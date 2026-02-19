@@ -6,6 +6,12 @@ We interact with a System by injecting input and monitoring output.
 
 ### Attributes
 
+### Number
+
+We number the chronological sequence in which System Interactions are processed.
+
+**Type:** Ordinal
+
 ### Name
 
 The name of the interaction originates from some model element in the [[System]]. In Executable UML, this might be the name of an event specification in the case of a `signal` [[Action Type]] or the name of a `state` in a `state entry` Action Type.
