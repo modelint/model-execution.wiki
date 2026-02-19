@@ -1,6 +1,6 @@
 An [[Actor]] plays the [[Role]] of an Output Target when it is the recipient, destination, or otherwise target of a [[System Output]] interaction.
 
-Here's an example where multiple such targets are specified in an Interaction:
+Here's an example where multiple such targets are specified in the same System Output:
 
     EVMAN ~|| UI, SIO : Door<S1> [ OPENING ]
 
