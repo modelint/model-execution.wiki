@@ -9,8 +9,8 @@ Note that the same term is used in the Shlaer-Mellor Metamodel and the concepts 
 
 ### Attributes
 
-No non-referential attributes.
-
 #### Name
 
-**Type:** X, based on String
+A descriptive name like `Elevator System` or `Air Traffic Controller Management`.
+
+**Type:** Modeling Language Name -> Name
