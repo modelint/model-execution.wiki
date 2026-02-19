@@ -1,5 +1,4 @@
-We interact with a System by injecting input and monitoring output.
-
+We interact with a System by injecting input into the System and observing the reponse in terms of emitted output or internal changes.
 
 ### Identifiers
 1. Number
