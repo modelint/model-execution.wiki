@@ -1,4 +1,4 @@
-
+An _actor_ is any behavioral component in a modeled system that we can interact with.
 
 ### Identifiers
 1. ID
