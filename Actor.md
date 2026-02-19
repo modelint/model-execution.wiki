@@ -4,6 +4,8 @@ For Executable UML these will be instances of classes, assigner state machines, 
 
 Other Modeling Languages may define their own kinds of Actors.
 
+In principle any comonent can be designated as an Actor, but it is most useful to focus on elements capable of interacting.
+
 ### Identifiers
 1. ID
 
