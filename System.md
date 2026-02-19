@@ -2,7 +2,7 @@ A System, from the perspective of our model debugger, is a bundle of modeled dat
 
 A better name might be 'System Under Test' or 'Modeled System'. But we settle with 'System' since 'model debugger' implies the rest.
 
-Note that the same term is used in the Shlaer-Mellor Metamodel and the concepts are closely aligned, but here we don't make the assumption that the content is modeled using that methodology.
+Note that the same term is used in the Shlaer-Mellor Metamodel and the concepts are closely aligned, but here we don't make the assumption that the content is modeled using that methodology. (even though that is certainly our immediate goal)
 
 ### Identifiers
 1. Name
