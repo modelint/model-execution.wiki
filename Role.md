@@ -2,7 +2,9 @@ The same Actor may participate in multiple [[Interaction]]s. Each such participa
 
 
 ### Identifiers
-1. Actor + ID
+1. Actor + Interaction + Role
+
+The additional Role attribute makes this a many associative relationship.
 
 ### Attributes
 
