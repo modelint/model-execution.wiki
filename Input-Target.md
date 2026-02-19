@@ -1,4 +1,4 @@
-An Actor plays the role of an Input Target when it is the recipient, destination, or otherwise target of a System Input interaction.
+An [[Actor]] plays the [[Role]] of an Input Target when it is the recipient, destination, or otherwise target of a System Input interaction.
 
 Here, for example:
 
