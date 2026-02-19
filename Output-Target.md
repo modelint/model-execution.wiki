@@ -10,7 +10,7 @@ Not all actions have receivers. For example, if we had instead specified the Sys
 
     Door<S1> [ OPENING ]
 
-...we are simply specifying a condition. It occurs and is of interest to the model debugger, but it is not directed to any particular destination.
+...we are simply specifying a condition. It occurs and is of interest to the model debugger user, but it is not directed to any particular destination.
 
 ### Identifiers
 1. Actor + Role + Interaction
