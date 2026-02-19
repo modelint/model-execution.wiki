@@ -15,7 +15,7 @@ Door<S1> [ OPENING ]
 We are simply specifying a condition. It occurs and is of interest to the debugger, but it is not directed to any particular destination.
 
 ### Identifiers
-1. Actor + Role
+1. Actor + Role + Interaction
 
 ### Attributes
 
