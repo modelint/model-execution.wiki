@@ -1,11 +1,11 @@
 
 
 ### Identifiers
-1. Address
+1. ID
 
 ### Attributes
 
-#### Address
+#### ID
 
 An unqualified address that can be resolved by the modeling language (metamodel) domain. In other words, the address structure is modeling language specific. For Shlaer-Mellor Executable UML, for example, we might have an address like:
 
