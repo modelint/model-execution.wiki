@@ -3,13 +3,13 @@ We interact with a System by injecting input into the System and observing the r
 ### Identifiers
 1. Number
 
-Since we assume there is only one Scenario loaded at a time, we assume the Number identifies a System Interaction in that Scenario.
+Since we assume there is only one Scenario loaded at a time, we assume the Number identifies an Interaction in that Scenario.
 
 ### Attributes
 
 ### Number
 
-We number the chronological sequence in which System Interactions are processed.
+We number the chronological sequence in which Interactions are processed.
 
 **Type:** Ordinal
 
