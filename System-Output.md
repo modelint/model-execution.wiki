@@ -1,6 +1,6 @@
 Conditions or occurrences that we observe in the [[System]] are considered _system outputs_.
 
-Typically, we are only interested in selected outputs occurring in some anticipated sequence which is why we model these as [[System Interaction]]s. From the [Elevator Case Study](https://github.com/modelint/elevator), we might be interested in the following output:
+Typically, we are only interested in selected outputs occurring in some anticipated sequence which is why we model these as [[Interaction]]s. From the [Elevator Case Study](https://github.com/modelint/elevator), we might be interested in the following output:
 
     EVMAN >|| UI : XFER<S1> Set destination( Floor=3 )
 
