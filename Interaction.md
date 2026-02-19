@@ -15,7 +15,7 @@ We number the chronological sequence in which Interactions are processed.
 
 ### Name
 
-The name of the interaction originates from some model element in the [[System]]. In Executable UML, this might be the name of an event specification in the case of a `signal` [[Action Type]] or the name of a `state` in a `state entry` Action Type.
+The name of the Interaction originates from some model element in the [[System]]. In Executable UML, this might be the name of an event specification in the case of a `signal` [[Action Type]] or the name of a `state` in a `state entry` Action Type.
 
 **Type:** Interaction Name -> Name
 
