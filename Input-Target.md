@@ -8,7 +8,7 @@ The ASLEV (Accessible Shaft Level) instance is the target of the `Stop request` 
 
 
 ### Identifiers
-1. Actor + Role
+1. Actor + Role + Interaction
 
 ### Attributes
 
