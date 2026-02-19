@@ -3,6 +3,8 @@ We interact with a System by injecting input into the System and observing the r
 ### Identifiers
 1. Number
 
+Since we assume there is only one Scenario loaded at a time, we assume the Number identifies a System Interaction in that Scenario.
+
 ### Attributes
 
 ### Number
