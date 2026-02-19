@@ -1,4 +1,4 @@
-The same Actor may participate in multiple [[System Interaction]]s. Each such participation is abstracted as a _role_.
+The same Actor may participate in multiple [[Interaction]]s. Each such participation is abstracted as a _role_.
 
 
 ### Identifiers
