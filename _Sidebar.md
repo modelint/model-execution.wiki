@@ -17,6 +17,7 @@
 + [[Execution Level]]
 + [[Input Source]]
 + [[Input Target]]
++ [[Interaction]]
 + [[Modeling Language]]
 + [[Output Source]]
 + [[Output Target]]
@@ -27,7 +28,6 @@
 + [[Supplied Parameter]]
 + [[System]]
 + [[System Input]]
-+ [[System Interaction]]
 + [[System Output]]
 
 #### Relationships
