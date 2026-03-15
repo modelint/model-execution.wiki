@@ -39,5 +39,8 @@ But we often want to retain the original query result as a relation variable in 
 So let's change our code accordingly:
 
 ```python
+ R = f"Anum:<{anum}>, Domain:<{self.state_machine.domain.name}>"
+Relation.restrict(db=mmdb, relation='Lifecycle Activity', restriction=R)
 lifecycle_activity_r = Relation.rename(db=mmdb, names={"Anum": "Activity"}, svar_name=rv_name)
+
 ``` 
