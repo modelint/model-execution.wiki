@@ -4,9 +4,9 @@ For example, we might want to look up information about the executing Lifecycle 
 
 So we use PyRAL to restrict the appropriate Lifecycle_Activity relvar on an Anum (activity number) and domain (domain name).
 
-`R = f"Anum:<{anum}>, Domain:<{self.state_machine.domain.name}>"
-Relation.restrict(db=mmdb, relation='Lifecycle Activity', restriction=R)
-lifecycle_activity_r = Relation.rename(db=mmdb, names={"Anum": "Activity"}, svar_name=rv_name)`
+    R = f"Anum:<{anum}>, Domain:<{self.state_machine.domain.name}>"
+    Relation.restrict(db=mmdb, relation='Lifecycle Activity', restriction=R)
+    lifecycle_activity_r = Relation.rename(db=mmdb, names={"Anum": "Activity"}, svar_name=rv_name)
 
 This yields a relation with a single tuple representing information about our Lifecycle Activity, like this:
 
