@@ -51,3 +51,6 @@ Note that the second line is no longer assigned to a python _r variable. We just
 PyRAL automatically saves the result of each query using the TclRAL variable ^relation that I told you to ignore earlier.  Scroll back up and and take a look. PyRAL saves the output of its latest query in the Tcl ^relation variable. So ^relation is the default input relation to any query with no specified input relation.
 
 In our example above, the Relation.rename method does not specify any `relation=` value, so it just takes the output of our restrict as input.  But note that we have added an svar_name parameter.  If we specify an svar_, we are telling PyRAL to instead save the query result using that variable name.
+
+
+*... to be continued 26-3-15 / LS*
