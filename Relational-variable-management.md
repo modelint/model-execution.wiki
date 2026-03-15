@@ -44,4 +44,5 @@ Relation.restrict(db=mmdb, relation='Lifecycle Activity', restriction=R)
 lifecycle_activity_r = Relation.rename(db=mmdb, names={"Anum": "Activity"}, svar_name=rv_name)
 
 ``` 
-Note that the second line is no longer assigned to a python _r variable. Instead, we supply it with 
+Note that the second line is no longer assigned to a python _r variable. We just perform the restrict operation, but where is the result?
+PyRAL automatically saves the result of each query using the TclRAL variable ^relation.  Scroll up and look at the header/body result and you can see that
