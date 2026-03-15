@@ -18,7 +18,7 @@ Informal notes, anything from a photo of a napkin or whiteboard sketch to a neat
 | #   | Title | Author | Creation | Modification | Version | Native |
 | :-: | :---- | :----- | :------- | :----------- | :------ | :----- |
 | 1   | [Simple elevator scenarios](https://github.com/modelint/elevator/blob/main/technical-notes/tn_5_Floor_search_algorithm.pdf) | Leon Starr | 2025-4-6 | 2026-1-21 | 0.2 | PDF | 
-| 2   | [Relational variable management]() | Leon Starr | 2026-3-15 | 2026-3-15 | 0.1 | Wiki | 
+| 2   | [Relational variable management](https://github.com/modelint/model-execution/wiki/Relational-variable-management) | Leon Starr | 2026-3-15 | 2026-3-15 | 0.1 | Wiki | 
 
 
      
