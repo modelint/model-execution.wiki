@@ -34,7 +34,9 @@ xi_flow_name = lifecycle_activity_r.body[0]['Executing_instance_flow']
 
 And our variable xi_flow_name would hold the string 'F1'.
 
-But we often want to retain the original query result as a relation variable in TclRAL so that we can use it as a jumping point for more queries.  We may want, for example, to apply the rename operation in preparation for doing a semijoin with some other metamodel class relvar.
+But we often want to retain the original query result as a relation variable in TclRAL so that we can use it as a jumping point for more queries.  We may want, for example, to apply the rename operation in preparation for doing a semijoin with some other metamodel class relvar. TclRAL can't do anything with our python variable, but we can tell TclRAL, via PyRAL, to save the query result using some relational variable name of our choosing. Later we can instruct TclRAL to input that variable into further relational operations.
+
+So let's change our code accordingly:
 
 ```python
 lifecycle_activity_r = Relation.rename(db=mmdb, names={"Anum": "Activity"}, svar_name=rv_name)
