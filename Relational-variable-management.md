@@ -27,6 +27,8 @@ Here's the complete result saved in a python variable with a header and body dic
 RelationValue(name='^relation', header={'Anum': 'string', 'Domain': 'string', 'Executing_instance_flow': 'string'}, body=[{'Anum': 'A40', 'Domain': 'Elevator Management', 'Executing_instance_flow': 'F1'}])
 ```
 
+You can see the header and body components of the relation in the structure above.  You might also notice the `^relation` name at the beginning. We'll get to that first part later on, so try to ignore it for now.
+
 Assuming a single tuple, as we have here, we can grab the label like so:
 ```python
 xi_flow_name = lifecycle_activity_r.body[0]['Executing_instance_flow']
