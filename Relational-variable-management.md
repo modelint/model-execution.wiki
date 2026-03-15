@@ -20,8 +20,17 @@ This yields a relation with a single tuple representing information about our Li
 
 We could just save the result of that query in a python structure. This is useful when we want to pick data out of any returned tuples. For example, we might want to grab the label of the executing instance flow (the instance executing our activity) and save it as a python variable.
 
+Here's the complete result saved in a python variable with a header and body dictionary.
+
 ```
 RelationValue(name='^relation', header={'Anum': 'string', 'Domain': 'string', 'Executing_instance_flow': 'string'}, body=[{'Anum': 'A40', 'Domain': 'Elevator Management', 'Executing_instance_flow': 'F1'}])
 ```
+
+Assuming a single tuple, as we have here, we can grab the label like so:
+```python
+xi_flow_name = lifecycle_activity_r.body[0]['Executing_instance_flow']
+```
+
+And our variable xi_flow_name would hold the string 'F1'.
 
 But we often want to retain the original query result as a relation variable in TclRAL so that we can use it as a jumping point for more queries.  We may want, for example, to apply a semijoin relational operation using our 
