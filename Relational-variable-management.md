@@ -52,5 +52,9 @@ PyRAL automatically saves the result of each query using the TclRAL variable ^re
 
 In our example above, the Relation.rename method does not specify any `relation=` value, so it just takes the output of our restrict as input.  But note that we have added an svar_name parameter.  If we specify an svar_, we are telling PyRAL to instead save the query result using that variable name.
 
+So during the process of model execution, we could just create as many temporary relational variables as we need, but sooner or later we're going to run into trouble.
+
+Let's put aside the obvious problem that we'll eventually lose track
+
 
 *... to be continued 26-3-15 / LS*
